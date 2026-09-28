@@ -2,10 +2,10 @@ export default function Experience() {
   return (
     <section id="experience" className="section">
       <span className="section-label">Experience</span>
-      <h2 className="section-heading">Where I've put the time in</h2>
+      <h2 className="section-heading">What I'm accomplishing:</h2>
       <p className="section-intro">
-        I haven't had a formal software role yet. This is what I've
-        been doing instead, and it's what I'd bring to a first one.
+        As I haven't had a formal software internship yet, this is what I've
+        been doing instead, and I would bring these skills to the next step in my career.
       </p>
 
       <div className="timeline">
@@ -14,11 +14,19 @@ export default function Experience() {
           <div className="timeline-title">
             MEng Software Engineering — Heriot-Watt University
           </div>
-          <p className="timeline-body">
-            [A sentence or two on relevant coursework, modules, or
-            group projects — compilers, algorithms, systems, whatever
-            is most relevant to the roles you're applying for.]
-          </p>
+          <div className="timeline-body">
+            <p>Received 2 Deputy Awards for achieving 6 or more A's (2024, 2026)</p>
+            <p>
+              Relevant modules include Data Structures and Algorithms, Software
+              Development, Software Engineering, Hardware-Software Interfaces,
+              Databases and Database Management.
+            </p>
+            <p>
+              Currently undertaking 4th year courses in Graphics, Games
+              Programming, Intelligent Robotics, Distributed and Parallel
+              Systems, and Rigorous Methods for Software Engineering.
+            </p>
+          </div>
         </div>
 
         <div className="timeline-item">
@@ -44,9 +52,10 @@ export default function Experience() {
       </div>
 
       <p className="experience-note">
-        I am looking for a placement in the tech industry that would last 
-        3-6 months, starting from June 2027. I am looking for software development
-        roles, but I am also interested in doing environments for graphics.
+        <b>I am currently looking for placements and internships in the tech industry, preferably
+        3-6 months starting from June 2027 - December 2027. Whilst I am mainly looking for software 
+        development roles, I would also be interested in many other outlets, including AI, Games Development 
+        and Web Devlopment. Please feel free to reach out if you have any opportunities!</b>
       </p>
     </section>
   )

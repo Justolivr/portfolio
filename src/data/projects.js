@@ -5,7 +5,7 @@ const projects = [
   {
     title: 'Simple Programming Language',
     status: 'in-progress',
-    period: '2026 —',
+    period: '2026 — Present',
     description:
       "A lexer, interpreter, and compiler written from scratch in Java. Currently working through tokenising source text, building an AST, and generating output that runs it — the classic path from source code to something executable.",
     stack: ['Java'],
@@ -15,7 +15,7 @@ const projects = [
   {
     title: 'Binairo Solver',
     status: 'shipped',
-    period: '2025',
+    period: '2025-2026',
     description:
       'A solver and playable version of Binairo (a binary logic puzzle in the same family as Sudoku), built with a constraint-based solving approach and a Tkinter interface.',
     stack: ['Python', 'Tkinter'],

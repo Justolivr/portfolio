@@ -500,19 +500,20 @@ button:focus-visible {
 }
 
 .experience-note {
-  margin-top: 44px;
+  margin: 44px auto 0;
   padding: 20px 22px;
   background: var(--paper-raised);
   border: 1px solid var(--line);
   border-radius: 6px;
-  font-size: 15px;
+  font-size: 18px;
   color: var(--ink-soft);
   max-width: var(--measure);
+  text-align: center;
 }
 
 /* ---------------- Contact ---------------- */
 .contact-grid {
-  margin-top: 40px;
+  margin-top: 20px;
   display: flex;
   flex-direction: column;
   gap: 0;
