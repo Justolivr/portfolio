@@ -8,7 +8,7 @@ const projects = [
     period: '2026 — Present',
     description:
       "A lexer, interpreter, and compiler written from scratch in Haskell. Currently working through tokenising source text, building an AST, and generating output that runs it — the classic path from source code to something executable.",
-    stack: ['Java'],
+    stack: ['Haskell'],
     repo: 'https://github.com/Justolivr/Simple-Programming-Language',
     demo: '',
   },
