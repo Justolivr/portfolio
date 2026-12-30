@@ -3,8 +3,8 @@
 
 const skillGroups = [
   {
-    group: 'Languages',
-    items: ['Python', 'Java', 'C', 'C#', 'OCaml', 'ARM Assembly', 'SQL'],
+    group: 'Languages (In Order of Proficiency)',
+    items: ['Python', 'Java', 'SQL', 'C', 'C#', 'OCaml', 'ARM Assembly', 'Haskell'],
   },
   {
     group: 'Web',

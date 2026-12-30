@@ -32,11 +32,11 @@ export default function Experience() {
         <div className="timeline-item">
           <div className="timeline-period">2026 — Present</div>
           <div className="timeline-title">
-            Building a compiler from scratch in Python
+            Building a compiler from scratch in Haskell
           </div>
           <p className="timeline-body">
             Working through a lexer, parser, and interpreter for a
-            small language in Java, largely to understand how the
+            small language in Haskell, largely to understand how the
             tools I use every day actually work under the hood.
           </p>
         </div>
